@@ -61,7 +61,7 @@ cover/
 verify_env.py
 
 
-test/
+tests/
 .python-version
 alembic.ini
 uv.lock
